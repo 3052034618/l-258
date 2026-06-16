@@ -1,0 +1,102 @@
+import type { Store, Inventory, InventoryAlert } from '@/types';
+
+export const mockStores: Store[] = [
+  {
+    id: 'store-001',
+    name: '朝阳路旗舰店',
+    address: '北京市朝阳区朝阳路168号',
+    manager: '张伟',
+    area: 5000,
+    phone: '010-88888801',
+  },
+  {
+    id: 'store-002',
+    name: '海淀中关村店',
+    address: '北京市海淀区中关村大街58号',
+    manager: '李娜',
+    area: 3500,
+    phone: '010-88888802',
+  },
+  {
+    id: 'store-003',
+    name: '西城金融街店',
+    address: '北京市西城区金融街28号',
+    manager: '王强',
+    area: 2800,
+    phone: '010-88888803',
+  },
+  {
+    id: 'store-004',
+    name: '东城王府井店',
+    address: '北京市东城区王府井大街120号',
+    manager: '刘芳',
+    area: 4200,
+    phone: '010-88888804',
+  },
+  {
+    id: 'store-005',
+    name: '朝阳国贸店',
+    address: '北京市朝阳区建国门外大街1号',
+    manager: '陈明',
+    area: 3800,
+    phone: '010-88888805',
+  },
+];
+
+export const mockInventory: Inventory[] = [
+  { id: 'inv-001', productId: 'prod-001', storeId: 'store-001', quantity: 120, lastRestock: '2026-06-15', minQuantity: 50, maxQuantity: 200 },
+  { id: 'inv-002', productId: 'prod-002', storeId: 'store-001', quantity: 85, lastRestock: '2026-06-14', minQuantity: 60, maxQuantity: 180 },
+  { id: 'inv-003', productId: 'prod-003', storeId: 'store-001', quantity: 25, lastRestock: '2026-06-10', minQuantity: 40, maxQuantity: 150 },
+  { id: 'inv-004', productId: 'prod-004', storeId: 'store-001', quantity: 18, lastRestock: '2026-06-08', minQuantity: 30, maxQuantity: 120 },
+  { id: 'inv-005', productId: 'prod-005', storeId: 'store-001', quantity: 200, lastRestock: '2026-06-16', minQuantity: 80, maxQuantity: 300 },
+  { id: 'inv-006', productId: 'prod-006', storeId: 'store-001', quantity: 45, lastRestock: '2026-06-12', minQuantity: 50, maxQuantity: 200 },
+  { id: 'inv-007', productId: 'prod-007', storeId: 'store-001', quantity: 15, lastRestock: '2026-06-05', minQuantity: 25, maxQuantity: 100 },
+  { id: 'inv-008', productId: 'prod-008', storeId: 'store-001', quantity: 150, lastRestock: '2026-06-15', minQuantity: 60, maxQuantity: 250 },
+];
+
+export const mockInventoryAlerts: InventoryAlert[] = [
+  {
+    id: 'alert-001',
+    productId: 'prod-003',
+    productName: '伊利纯牛奶250ml',
+    storeId: 'store-001',
+    storeName: '朝阳路旗舰店',
+    currentQuantity: 25,
+    safetyStock: 40,
+    level: 'yellow',
+    createdAt: '2026-06-16 08:30:00',
+  },
+  {
+    id: 'alert-002',
+    productId: 'prod-004',
+    productName: '蒙牛酸奶原味',
+    storeId: 'store-001',
+    storeName: '朝阳路旗舰店',
+    currentQuantity: 18,
+    safetyStock: 30,
+    level: 'yellow',
+    createdAt: '2026-06-16 09:15:00',
+  },
+  {
+    id: 'alert-003',
+    productId: 'prod-007',
+    productName: '乐事薯片原味',
+    storeId: 'store-001',
+    storeName: '朝阳路旗舰店',
+    currentQuantity: 15,
+    safetyStock: 25,
+    level: 'red',
+    createdAt: '2026-06-16 10:00:00',
+  },
+  {
+    id: 'alert-004',
+    productId: 'prod-006',
+    productName: '康师傅红烧牛肉面',
+    storeId: 'store-002',
+    storeName: '海淀中关村店',
+    currentQuantity: 42,
+    safetyStock: 50,
+    level: 'yellow',
+    createdAt: '2026-06-16 07:45:00',
+  },
+];
